@@ -1,0 +1,14 @@
+{
+  "name": "predicted-crypto-week-02",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Steady Crypto Momentum: volatility-scaled spot crypto paper bot for predicted.gg",
+  "scripts": {
+    "test": "node test.mjs",
+    "bot": "node bot.mjs",
+    "live": "node bot.mjs --live",
+    "bind": "node bind.mjs"
+  },
+  "engines": { "node": ">=22.18" }
+}
